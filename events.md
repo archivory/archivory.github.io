@@ -18,6 +18,11 @@ bannerphoto:
 
 Jonathan Schlesinger presented "Berthold Laufer and Environmental History: Another Look at Collected Ivories from China."
 
+### Circle the City 2026
+**April 25, 2026** · Camp Dellwood, Indianapolis, Indiana
+
+The ArchIvory team joined the Girl Scouts at Circle the City 2026, sharing the history of ivory and elephants with scouts and their families.
+
 ### Indiana Association of Historians
 **April 11, 2026** · Richmond, Indiana
 
