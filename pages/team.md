@@ -47,23 +47,23 @@ Conservator, Newfields - Indianapolis Museum of Art
 <div class="cell medium-5 text-center">
 <img src="{{ site.baseurl }}{{ site.urlimg }}/Ellie_portrait.png">
 <h3>Ellie Kurt</h3>
-Former Research Assistant
+Research Assistant
 </div>
 <div class="cell medium-5 small-offset-1 text-center">
 <img src="{{ site.baseurl }}{{ site.urlimg }}/Andrew_portrait.jpg">
 <h3>Andrew Pope</h3>
-Former Research Assistant
+Research Assistant
 </div>
 </div>
 <div class="grid-x grid-padding-y align-center">
 <div class="cell medium-5 text-center">
 <img src="{{ site.baseurl }}{{ site.urlimg }}/Advait_portrait.jpg">
 <h3>Advait Hirlekar</h3>
-Former Research Assistant
+Research Assistant
 </div>
 <div class="cell medium-5 small-offset-1 text-center">
 <img src="{{ site.baseurl }}{{ site.urlimg }}/Dilip_portrait.jpg">
 <h3>Dilip Francies</h3>
-Former Research Assistant
+Research Assistant
 </div>
 </div>
