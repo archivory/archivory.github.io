@@ -45,10 +45,10 @@ repository: 'archivory/archivory.github.io' # change this to your repository nam
 title: "ArchIvory"
 
 # Subtitle of your website. Leave blank if you want to.
-subtitle: "An Interdisciplinary Research Project"
+subtitle: "Ivory as an archive of environmental history"
 
 # A longer description of your site (max 150 words). Helps search engines find you.
-description: "Experimental Ivory Studies"
+description: "ArchIvory reads ivory carvings as archives of environmental history, combining museum collections, family heirlooms, and historical and scientific analysis."
 
 # These credits show up in the includes/_footer.html
 # Main author of the website.
