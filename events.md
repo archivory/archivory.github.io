@@ -7,7 +7,7 @@ bannerphoto:
 
 <div style="border:4px solid #abbf73;font-weight:bold;padding:0.4em 1.5em;margin-bottom:1.5em;border-radius:0;display:block;text-align:center;line-height:1.35;max-width:1000px;width:90%;margin-left:auto;margin-right:auto;">
 	<p style="margin:0;font-size:1.08em;color:#000000;font-family:'Montserrat', 'Arial', 'Helvetica Neue', sans-serif;line-height:1.35;white-space:pre-line;">
-		The ArchIvory team shares its work at scholarly venues and in communities across Indiana, partnering with libraries, museums, and cultural heritage institutions to bring the history of ivory to life.
+		From national parks in Zambia to county libraries in Indiana, the ArchIvory team shares its work with scholars, conservationists, and communities around the world and close to home.
 	</p>
 </div>
 
@@ -71,4 +71,19 @@ Andy Pope and Ellie Kurt presented a poster on the project's early research init
 ### First Thursday Festival
 **April 3, 2025** · Fine Arts Plaza, Indiana University
 
-Our first event, bringing the community together to learn about elephants and ivory.
+Our first public outreach event, bringing the community together to learn about elephants and ivory.
+
+### XRF Spectroscopy and Ivory: Researching a Rapid Portable Test for Elephant Ivory
+**September 2024** · EU Wildlife Forensics Conference, Prague, Czech Republic
+
+Jonathan Schlesinger presented research on a rapid, portable XRF test for identifying elephant ivory.
+
+### XRF Spectroscopy and Ivory: Researching a Rapid Portable Test for Elephant Ivory
+**June 2024** · Lusaka National Park, Zambia
+
+Jonathan Schlesinger presented research on a rapid, portable XRF test for elephant ivory to Park Rangers International and Zambia's Department of National Parks and Wildlife (DNPW).
+
+### In Search of History in Ivory's Archives
+**June 9, 2023** · British Museum, London, UK
+
+Jonathan Schlesinger spoke at the conference "Visual and Material Culture in China, 1796–1912."
