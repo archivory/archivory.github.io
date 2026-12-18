@@ -4,18 +4,17 @@ title: "Publications & Presentations"
 permalink: /publications-and-presentations/
 ---
 
-<h1>Publications & Presentations</h1>
-
-<p>Welcome to the Publications & Presentations page. Here you will find a curated list of our research publications and presentations.</p>
-
 <h2>Publications</h2>
 
 <ul>
-  <li>“Ivory as Archive: Environmental History in Museum Collections,” <i>American Historical Review</i> [forthcoming 2026; a profile for the AHR History Lab]</li>
+  <li>Jonathan Schlesinger, J. Ryan Kennedy, Kristine Korzow, Vicky M. Oelze, and Peter E. Sauer, “<a href="https://doi.org/10.1093/ahr/rhag323">Ivory as Archive: Environmental History in Museum Collections</a>,” <i>American Historical Review</i> 131, no. 3 (2026): 1054–1063.</li>
+  <li>Jonathan Schlesinger, “Berthold Laufer and Ivory,” in <i>The Academic Legacy of Berthold Laufer</i>, ed. Deborah Bekken and Elinor Pearlstein (Art Media Resources, forthcoming 2027).</li>
 </ul>
 
 <h2>Presentations</h2>
+
 <ul>
-  <li>“Ivory in Three Keys: Reading Environmental History in Libraries, Museums, and Labs,” Newberry Library, Chicago IL (Scheduled for March 6, 2026)</li>
-  <li>"ArchIvory: Unlocking the Historical Pathways of Ivory Through Science and Stories" — presented by Andrew Pope and Ellie Kurt at the Luddy School of Informatics, Computing, and Engineering Doctoral Research Forum, on February 28, 2025</li>
+  <li>Jonathan Schlesinger, “Berthold Laufer and Environmental History: Another Look at Collected Ivories from China,” Symposium on Berthold Laufer, Field Museum, Chicago, IL, June 18, 2026.</li>
+  <li>Jonathan Schlesinger, “Ivory in Three Keys: Reading Environmental History in Libraries, Museums, and Labs,” Premodern Studies Scholarly Seminar, Newberry Library, Chicago, IL, March 6, 2026.</li>
+  <li>Andrew Pope and Ellie Kurt, “ArchIvory: Unlocking the Historical Pathways of Ivory Through Science and Stories,” Doctoral Research Forum, Luddy School of Informatics, Computing, and Engineering, Indiana University, February 28, 2025.</li>
 </ul>
