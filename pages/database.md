@@ -5,20 +5,26 @@ permalink: /database
 bannerphoto:
 ---
 
-<h1>Database</h1>
-<p>The database unites curatorial records and scientific analyses of ivory objects into one open platform. It is designed to:</p> 
+<p>Our goal is an open-access database that brings curatorial records and scientific analyses of ivory objects together on one platform. We have already identified more than 85,000 ivory objects in museum collections, and we are adding test results for selected pieces as our analyses progress. Each record brings together an object's date, attribution, material, and, where available, images and scientific test results.</p>
 
-- Track change over time — for example, shifts in ivory fan production between 18th- and 19th-century Europe
-- Reveal hidden connections — using multimodal machine learning to cluster data, such as by spotting visual cues in 18th- and 19th-century Chinese fans 
+<p>When it launches, the database will help researchers and the public:</p>
 
-As new tests and data are added, the database will continue to grow and evolve. More functional and exciting tools are coming soon!
+- **Track change over time**, for example how museum holdings of ivory fans shift between the 18th and 19th centuries
+- **Visualize patterns** that no single collection can reveal, across places, periods, and types of objects
+- **Find related objects**, identifying visually similar pieces held in different museums so researchers can follow up on them
 
+<h2>A first look at the data</h2>
 
-<h2>Ivory Fans in 18th Century</h2>
-<img src="/assets/img/ivory fans 18th century.jpg" alt="Ivory Fans in 18th Century" style="max-width:100%;margin:2em 0;">
+<p>Ivory fans are our first case study, chosen because they are so well catalogued. These maps show the ivory fans in our database, grouped by the country where they are attributed to have been made. They reflect what major museums chose to collect and how they catalogued it, not necessarily how many fans were actually produced. That gap between surviving collections and past production is itself one of the questions the database is designed to explore.</p>
 
-<h2>Ivory Fans in 19th Century</h2>
-<img src="/assets/img/ivory fans in the 19th century.jpg" alt="Ivory Fans in 19th Century" style="max-width:100%;margin:2em 0;">
+<p><em>Each circle represents a country of attribution, not a specific city. Note that the two maps use different scales.</em></p>
 
-<h2>Machine Learning Identifies 18th and 19th Century Fans</h2>
-<img src="/assets/img/Machine learning identifies 18th and 19th century fans.jpg" alt="Machine Learning Identifies 18th and 19th Century Fans" style="max-width:100%;margin:2em 0;">
+<h3>Ivory fans, 18th century</h3>
+<img src="/assets/img/ivory fans 18th century.jpg" alt="Map of ivory fans in museum collections by country of attribution, 18th century" style="max-width:100%;margin:1em 0 2em 0;">
+
+<h3>Ivory fans, 19th century</h3>
+<img src="/assets/img/ivory fans in the 19th century.jpg" alt="Map of ivory fans in museum collections by country of attribution, 19th century" style="max-width:100%;margin:1em 0 2em 0;">
+
+<h2>Work with us</h2>
+
+<p>Are you a curator or collections manager? We would welcome the chance to include your records. <a href="/contact">Get in touch.</a></p>
