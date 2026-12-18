@@ -13,8 +13,16 @@ permalink: /publications-and-presentations/
 
 <h2>Presentations</h2>
 
+<p>From the British Museum to national parks in Zambia, we share our research with scholars and conservationists around the world.</p>
+
 <ul>
   <li>Jonathan Schlesinger, “Berthold Laufer and Environmental History: Another Look at Collected Ivories from China,” Symposium on Berthold Laufer, Field Museum, Chicago, IL, June 18, 2026.</li>
+  <li>The ArchIvory Team, panel and discussion, Indiana Association of Historians Annual Meeting, Richmond, IN, April 11, 2026.</li>
   <li>Jonathan Schlesinger, “Ivory in Three Keys: Reading Environmental History in Libraries, Museums, and Labs,” Premodern Studies Scholarly Seminar, Newberry Library, Chicago, IL, March 6, 2026.</li>
+  <li>Jonathan Schlesinger, “Ivory as Archive: Environmental History in Museum Collections,” American Historical Association Annual Meeting, Chicago, IL, January 10, 2026.</li>
+  <li>Andrew Pope and Ellie Kurt, poster on the project’s early research initiatives and proposed methods, Doctoral Poster Session, Luddy Hall, Indiana University, April 11, 2025.</li>
   <li>Andrew Pope and Ellie Kurt, “ArchIvory: Unlocking the Historical Pathways of Ivory Through Science and Stories,” Doctoral Research Forum, Luddy School of Informatics, Computing, and Engineering, Indiana University, February 28, 2025.</li>
+  <li>Jonathan Schlesinger, “XRF Spectroscopy and Ivory: Researching a Rapid Portable Test for Elephant Ivory,” EU Wildlife Forensics Conference, Prague, Czech Republic, September 2024.</li>
+  <li>Jonathan Schlesinger, “XRF Spectroscopy and Ivory: Researching a Rapid Portable Test for Elephant Ivory,” presented to Park Rangers International and the Department of National Parks and Wildlife (DNPW), Lusaka National Park, Zambia, June 2024.</li>
+  <li>Jonathan Schlesinger, “In Search of History in Ivory’s Archives,” Visual and Material Culture in China, 1796–1912, British Museum, London, UK, June 9, 2023.</li>
 </ul>
