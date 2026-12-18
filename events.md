@@ -18,7 +18,7 @@ bannerphoto:
 
 The ArchIvory team joined the Girl Scouts at Circle the City 2026, sharing the history of ivory and elephants with scouts and their families.
 
-### Informative Talk and Discussion
+### Talk and Discussion
 **December 1, 2025** · Meadowood Retirement Community, Bloomington, Indiana
 
 Our first public education session: Jonathan Schlesinger gave an informal talk on ivory, its global role, and its history in Indiana.
