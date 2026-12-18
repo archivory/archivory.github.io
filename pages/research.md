@@ -6,15 +6,13 @@ permalink: /research
 
 
 
-
 <div class="callout primary" style="margin-bottom:2rem; padding:2rem; border-radius:10px; box-shadow:0 2px 8px #ccc; background:#f9fafb;">
 	<p style="margin:0 0 0.5em 0; font-size:0.9em; text-transform:uppercase; letter-spacing:0.08em; color:#666;">Featured publication</p>
 	<h2 style="margin-top:0;">“Ivory as Archive: Environmental History in Museum Collections”</h2>
 	<p style="font-size:1.1em; font-style:italic; color:#444;">Our team makes the case for reading museum ivories as archives of environmental history. <i>American Historical Review</i> 131, no. 3 (2026).</p>
-	<p><a href="/publications-and-presentations" style="font-weight:bold; color:#0056b3;">Read the article &rarr;</a></p>
+	<p><a href="https://doi.org/10.1093/ahr/rhag323" style="font-weight:bold; color:#0056b3;">Read the article &rarr;</a></p>
 	<p style="margin-bottom:0; font-size:0.95em; color:#444;">In the news: <a href="/2025/01/30/research-impact.html" style="color:#0056b3;">“History professor tracks ivory trade by drawing on campus and global experts,” IU Research Impact</a></p>
 </div>
-
 # Our Research
 
 <div class="grid-x grid-margin-x">
