@@ -13,13 +13,14 @@ permalink: /research
 	<p><a href="https://doi.org/10.1093/ahr/rhag323" style="font-weight:bold; color:#0056b3;">Read the article &rarr;</a></p>
 	<p style="margin-bottom:0; font-size:0.95em; color:#444;">In the news: <a href="/2025/01/30/research-impact.html" style="color:#0056b3;">“History professor tracks ivory trade by drawing on campus and global experts,” IU Research Impact</a></p>
 </div>
+
 # Our Research
 
 <div class="grid-x grid-margin-x">
 		<div class="cell small-12 medium-4">
 			<a href="/database" style="text-decoration:none; color:inherit;">
 				   <div class="card" style="box-shadow:0 2px 8px #ccc; border-radius:10px; overflow:hidden; margin-bottom:2rem; display:flex; flex-direction:column; height:100%; cursor:pointer;">
-					   <img src="/assets/img/fan-map-18th-century.jpg" alt="Map of ivory fans in 18th-century European collections" style="width:100%; height:180px; object-fit:cover;">
+					   <img src="/assets/img/ivory fans 18th century.jpg" alt="Map of ivory fans in 18th-century European collections" style="width:100%; height:180px; object-fit:cover; object-position:35% 62%;">
 					<div style="padding:1rem; flex:1 1 auto; min-height:180px; display:flex; flex-direction:column;">
 						<h2 style="margin-top:0;">Database</h2>
 												<p style="flex:1 1 auto;">Records of more than 85,000 ivory objects identified in museum collections, with test results added for selected pieces.<br><strong>Public launch coming soon.</strong></p>
@@ -40,12 +41,12 @@ permalink: /research
 			</a>
 		</div>
 		<div class="cell small-12 medium-4">
-					<a href="/updates" style="text-decoration:none; color:inherit;">
+					<a href="/contact" style="text-decoration:none; color:inherit;">
 						<div class="card" style="box-shadow:0 2px 8px #ccc; border-radius:10px; overflow:hidden; margin-bottom:2rem; display:flex; flex-direction:column; height:100%; cursor:pointer;">
 							<img src="/assets/img/elephants.jpg" alt="Elephants" style="width:100%; height:180px; object-fit:cover; border-bottom:2px solid #eee;">
 							<div style="padding:1rem; flex:1 1 auto; min-height:180px; display:flex; flex-direction:column;">
-								<h2 style="margin-top:0;">Updates</h2>
-								<p style="flex:1 1 auto;">News from the lab and the field. Indiana families have donated more than 120 heirlooms, and ZooMS, isotope, and DNA testing is underway.</p>
+								<h2 style="margin-top:0;">Share Your Ivory</h2>
+								<p style="flex:1 1 auto;">Indiana families have donated more than 120 heirlooms to the project. Have an ivory object at home? We'd love to learn its story.</p>
 							</div>
 						</div>
 					</a>
