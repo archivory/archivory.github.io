@@ -39,7 +39,7 @@ Jonathan Schlesinger spoke at the Newberry's Premodern Studies Scholarly Seminar
 Jonathan Schlesinger presented the team's research on ivory carvings as archives of environmental history.
 
 ### Informative Talk and Discussion
-**December 1, 2025** · Meadowwood Senior Living Community
+**December 1, 2025** · Meadowood Retirement Community, Bloomington, Indiana
 
 Our first public education session: Jonathan Schlesinger gave an informal talk on ivory, its global role, and its history in Indiana.
 
