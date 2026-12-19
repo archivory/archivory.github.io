@@ -27,3 +27,9 @@ permalink: /publications-and-presentations/
   <li>Jonathan Schlesinger, “XRF Spectroscopy and Ivory: Researching a Rapid Portable Test for Elephant Ivory,” presented to Park Rangers International and the Department of National Parks and Wildlife (DNPW), Lusaka National Park, Zambia, June 2024.</li>
   <li>Jonathan Schlesinger, “In Search of History in Ivory’s Archives,” Visual and Material Culture in China, 1796–1912, British Museum, London, UK, June 9, 2023.</li>
 </ul>
+
+<h2>In the News</h2>
+
+<ul>
+  <li>Jaleesa Elliott, “<a href="https://news.iu.edu/live/news/37699-research-impact-history-professor-tracks-ivo">Research Impact: History Professor Tracks Ivory Trade by Drawing on Campus and Global Experts</a>,” IU News, August 13, 2024.</li>
+</ul>
