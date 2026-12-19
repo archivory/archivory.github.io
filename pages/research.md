@@ -25,9 +25,8 @@ permalink: /research
   <p class="rs-label">Featured publication</p>
   <h2>“Ivory as Archive: Environmental History in Museum Collections”</h2>
   <p style="margin-bottom:0.3rem;">What can six ivory figurines at IU's Eskenazi Museum of Art teach us?</p>
-  <p style="font-size:0.95rem;color:#666;"><i>American Historical Review</i> 131, no. 3 (2026), History Lab.</p>
-  <p><a class="rs-link" href="https://doi.org/10.1093/ahr/rhag323">Read the article &rarr;</a></p>
-    <p style="margin-bottom:0;font-size:0.95rem;">In the news: <a href="https://news.iu.edu/live/news/37699-research-impact-history-professor-tracks-ivo">“History professor tracks ivory trade by drawing on campus and global experts,” IU News (2024)</a></p>
+  <p style="font-size:0.95rem;color:#666;margin-bottom:0.9rem;"><i>American Historical Review</i> 131, no. 3 (2026), History Lab.</p>
+  <p style="margin-bottom:0;"><a class="rs-link" href="https://doi.org/10.1093/ahr/rhag323">Read the article &rarr;</a></p>
 </div>
 
 <div class="rs-cards">
