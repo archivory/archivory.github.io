@@ -23,6 +23,4 @@ We also thank our programming partners for their collaboration and support:
 - Meadowood Retirement Community
 - Girl Scouts of Central Indiana
 
-Their partnership has helped us reach new audiences and expand the impact of the ArchIvory project.
-
 We are also grateful to the institutions that have invited us to share our research, including the British Museum, the Newberry Library, the Field Museum, the American Historical Association, the Indiana Association of Historians, the EU Wildlife Forensics Conference, and Park Rangers International and Zambia's Department of National Parks and Wildlife.
