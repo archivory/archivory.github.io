@@ -51,7 +51,6 @@ permalink: /research
       <img src="/assets/img/elephants-card-2.jpg" alt="Elephants at sunrise, Kafue National Park, Zambia">
     <div class="rs-body">
       <h3>Share Your Ivory</h3>
-      <p>Have an antique ivory object and a story to tell?</p>
-    </div>
+      <p>Have an antique ivory object and a story&nbsp;to&nbsp;tell?</p>    </div>
   </a>
 </div>
