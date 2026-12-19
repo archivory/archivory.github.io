@@ -5,13 +5,13 @@ permalink: /research
 ---
 
 <style>
-  .rs-feature { background:#fff; border-radius:10px; box-shadow:0 2px 8px #ccc; border-top:4px solid #abbf73; padding:1.6rem 2rem; margin:0 auto 2.5rem auto; }
-  .rs-feature .rs-label { margin:0 0 0.7rem 0; font-size:0.85rem; text-transform:uppercase; letter-spacing:0.08em; color:#836249; }
+    .rs-feature { background:#fff; border-radius:10px; box-shadow:0 2px 8px #ccc; border-top:4px solid #abbf73; padding:1.4rem 2rem 1.5rem 2rem; margin:0 auto 2.5rem auto; }
+  .rs-feature .rs-label { margin:0 0 0.35rem 0; font-size:0.85rem; text-transform:uppercase; letter-spacing:0.08em; color:#836249; }
   .rs-feature h2 { margin:0 0 0.6rem 0; }
   .rs-feature p { color:#483b32; }
-  .rs-feature h2, .rs-feature .rs-q, .rs-feature .rs-cite { margin:0 0 0.7rem 0; line-height:1.4; }
+  .rs-feature h2, .rs-feature .rs-q, .rs-feature .rs-cite { margin:0 0 0.4rem 0; line-height:1.35; }
   .rs-feature .rs-cite { font-size:0.95rem; color:#666; }
-  .rs-feature .rs-go { margin:1.1rem 0 0 0; }
+  .rs-feature .rs-go { margin:0.9rem 0 0 0; }
   .rs-link { font-weight:600; color:#483b32; text-decoration:none; border-bottom:3px solid #abbf73; padding-bottom:2px; }
   .rs-link:hover { border-bottom-color:#483b32; color:#483b32; }
   .rs-cards { display:grid; grid-template-columns:repeat(3, 1fr); gap:1.8rem; margin-bottom:2.5rem; }
