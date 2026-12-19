@@ -14,8 +14,6 @@ permalink: /publications-and-presentations/
 
 <h2>Presentations</h2>
 
-<p>From the British Museum to national parks in Zambia, we share our research with scholars and conservationists around the world.</p>
-
 <ul>
   <li>Jonathan Schlesinger, “Berthold Laufer and Environmental History: Another Look at Collected Ivories from China,” Symposium on Berthold Laufer, Field Museum, Chicago, IL, June 18, 2026.</li>
   <li>The ArchIvory Team, panel and discussion, Indiana Association of Historians Annual Meeting, Richmond, IN, April 11, 2026.</li>
