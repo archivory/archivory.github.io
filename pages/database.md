@@ -9,9 +9,9 @@ bannerphoto:
 
 <p>When it launches, the database will help researchers and the public:</p>
 
-- **Track change over time**, for example how museum holdings of ivory fans shift between the 18th and 19th centuries
-- **Visualize patterns** that no single collection can reveal, across places, periods, and types of objects
-- **Find related objects**, identifying visually similar pieces held in different museums so researchers can follow up on them
+- **Track change over time** across regions, eras, and object types
+- **Visualize patterns** that no single collection can reveal
+- **Find related objects** in different collections
 
 <h2>A first look at the data</h2>
 
