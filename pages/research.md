@@ -48,7 +48,7 @@ permalink: /research
       <img src="/assets/img/elephants-card-2.jpg" alt="Elephants at sunrise, Kafue National Park, Zambia">
     <div class="rs-body">
       <h3>Share Your Ivory</h3>
-            <p>Indiana families have donated more than 120 heirlooms to the project. Have your own antique ivory object at home and a story to tell? Get in touch.</p>
+      <p>Indiana families have donated more than 120 heirlooms to the project. Have your own antique ivory object at home and a story to tell?</p>
     </div>
   </a>
 </div>
