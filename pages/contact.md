@@ -15,3 +15,8 @@ The ArchIvory Project<br>
 Bloomington, Indiana 47405<br>
 812-855-6882
 </p>
+
+<figure style="max-width:900px;margin:0 auto 1rem auto;">
+<img src="/assets/img/contact-elephants.jpg" alt="Elephants at sunrise, Kafue National Park, Zambia" style="width:100%;border-radius:10px;box-shadow:0 2px 8px #ccc;display:block;">
+<figcaption style="text-align:center;font-size:0.95rem;color:#666;margin-top:0.6rem;">Elephants at sunrise, Kafue National Park, Zambia</figcaption>
+</figure>
