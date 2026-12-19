@@ -11,8 +11,8 @@ permalink: /partner
 <h3>Share your ivory</h3>
 <p>Have an antique ivory object at home? Tell us its story. Indiana families have already donated more than 120 heirlooms to the project.</p>
 
-<h3>Share collection records</h3>
-<p>Curators and collections managers can help us build our database of ivory objects in museum collections.</p>
+<h3>Museums and collections</h3>
+<p>Curators, conservators, and collections managers know their objects best. We'd welcome the chance to learn about the ivory in your care (its history, provenance, and stories) and to explore minimally destructive scientific testing of selected pieces together.</p>
 
 <h3>Host a program</h3>
 <p>We bring talks, story times, and hands-on activities to libraries, schools, senior communities, and youth groups. See our <a href="/events">past programs</a>.</p>
