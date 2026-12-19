@@ -42,6 +42,6 @@ The ArchIvory team shared the project and our soap carving activity with festiva
 ### First Thursday Festival
 **April 3, 2025** · Fine Arts Plaza, Indiana University, Bloomington
 
-Our first public event, bringing the community together to learn about elephants and ivory, with soap carving for all ages.
+Our first public event. Despite the rain, visitors crowded our booth to talk about elephants and ivory and to try soap carving.
 
 <p style="margin-top:2.5rem;font-style:italic;">Looking for our scholarly talks? See <a href="/publications-and-presentations/" style="white-space:nowrap;">Publications &amp; Presentations</a>.</p>
