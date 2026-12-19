@@ -1,5 +1,5 @@
 ---
-title: About the Team
+title: The Team
 layout: page
 permalink: /team
 bannerphoto: team_ivory_beads_large.png
