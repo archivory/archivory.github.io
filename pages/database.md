@@ -32,4 +32,4 @@ bannerphoto:
 
 <h2>Work with us</h2>
 
-<p>Are you a curator, conservator, or collections manager? We'd love to learn about the ivory in your collection and to explore minimally destructive scientific testing of selected pieces together. <a href="/contact">Get in touch.</a></p>
+<p>Are you a curator, conservator, or collections manager? Tell us about the ivory in your collection, and we can explore minimally destructive scientific testing of selected pieces together. <a href="/contact">Get in touch.</a></p>
