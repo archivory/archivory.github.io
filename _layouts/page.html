@@ -3,10 +3,14 @@ layout: default
 format: page
 ---
 
-<div class="cell large-12 text-center">
-    {% if page.bannerphoto and page.bannerphoto != "" %}<div class="title banner" style="background-image: url('{{ site.baseurl }}{{ site.urlimg }}{{ page.bannerphoto }}'); background-size: cover; background-repeat: no-repeat; display: flex; align-items: center; justify-content: center; height: 30vh;">{% else %}<div class="title banner" style="display: flex; align-items: center; justify-content: center; padding: 2.5rem 0 0.5rem 0;">{% endif %}
-		<h1 style="background-color: #ffffff; padding: 25px 20px;">{{page.title}}</h1>
-	</div>
+{% if page.bannerphoto and page.bannerphoto != "" %}
+<div class="darkbg" style="background-image: linear-gradient(rgba(72,59,50,0.72), rgba(72,59,50,0.72)), url('{{ site.baseurl }}{{ site.urlimg }}{{ page.bannerphoto }}'); background-size: cover; background-position: center; padding: 3.5rem 0 3.2rem 0; margin-bottom: 2.5rem;">
+{% else %}
+<div class="darkbg" style="padding-bottom:1.2rem;margin-bottom:2.5rem;">
+{% endif %}
+<div class="grid-container">
+<h1 class="center siteheader subheadline"{% if page.bannerphoto and page.bannerphoto != "" %} style="text-shadow:0 1px 6px rgba(0,0,0,0.6);"{% endif %}>{{ page.title }}</h1>
+</div>
 </div>
 
 <div class="grid-container">
