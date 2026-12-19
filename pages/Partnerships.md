@@ -4,7 +4,7 @@ layout: page
 permalink: /partner
 ---
 
-<p style="text-align:center;font-size:1.3rem;font-weight:500;line-height:1.6;color:#483b32;max-width:760px;margin:0.5rem auto 2.5rem auto;text-wrap:balance;">Whether you have an heirloom at home, care for a museum collection, or run programs for your community, there are many ways to get involved.</p>
+<p style="text-align:center;font-size:1.3rem;font-weight:500;line-height:1.6;color:#483b32;max-width:760px;margin:0.5rem auto 2.5rem auto;text-wrap:balance;">There are many ways to get involved:</p>
 
 <div style="max-width:760px;margin:0 auto;">
 
