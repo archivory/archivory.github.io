@@ -7,8 +7,7 @@ bannerphoto: research.jpg
 
 <div class="cell large-10">
 <h3>Monroe County History Center Workday: Photos & Videos</h3>
-<p>We were privileged to work with the team at the Monroe County History Center to perform ZooMS testing on a number of items, including an old lace kit and an organ from the 1800s! The pictures below show team members using tiny sticks, much like matches, to collect surface residues from the items. We then send these samples to our partners at labs across the country to analyze the results. </p>
-</div>
+<p>We were privileged to work with the team at the Monroe County History Center to perform ZooMS testing on a lacemaking kit, an early 19th-century piano with ivory-veneered keys, and other objects! The pictures below show team members using sampling sticks to collect microscopic amounts of collagen from the items. We then sent these samples to the lab of our partner Kristine Korzow at Texas A&M for analysis.</p>
 
 <div class="grid-x grid-margin-x grid-margin-y">
   <div class="cell medium-3 small-6" style="margin-bottom:2em;" >
