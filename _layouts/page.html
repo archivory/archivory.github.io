@@ -4,7 +4,7 @@ format: page
 ---
 
 <div class="cell large-12 text-center">
-    <div class="title banner" style="background-image: url('{{ site.baseurl }}{{ site.urlimg }}{{ page.bannerphoto }}'); background-size: cover; background-repeat: no-repeat; display: flex; align-items: center; justify-content: center; height: 30vh;">
+    {% if page.bannerphoto and page.bannerphoto != "" %}<div class="title banner" style="background-image: url('{{ site.baseurl }}{{ site.urlimg }}{{ page.bannerphoto }}'); background-size: cover; background-repeat: no-repeat; display: flex; align-items: center; justify-content: center; height: 30vh;">{% else %}<div class="title banner" style="display: flex; align-items: center; justify-content: center; padding: 2.5rem 0 0.5rem 0;">{% endif %}
 		<h1 style="background-color: #ffffff; padding: 25px 20px;">{{page.title}}</h1>
 	</div>
 </div>
