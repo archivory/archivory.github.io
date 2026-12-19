@@ -7,8 +7,7 @@ bannerphoto: first_thursdays.png
 
 <div class="cell large-10">
 <h3>First Thursday: April</h3>
-<p>Photos and media from the April First Thursday event. Even though it was raining outside, we still had a lot of fun with our soap carving activity! </p>
-</div>
+<p>Photos from the April 2025 First Thursday Festival, our first public event. Even though it was raining, we had a lot of fun carving Ivory soap at our busy booth!</p>
 
 <div class="grid-x grid-margin-x grid-margin-y">
   <div class="cell small-12 medium-6">
