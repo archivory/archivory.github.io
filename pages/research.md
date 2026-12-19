@@ -32,7 +32,7 @@ permalink: /research
 		<div class="cell small-12 medium-4">
 			<a href="/publications-and-presentations" style="text-decoration:none; color:inherit;">
 				<div class="card scholarship-card" style="box-shadow:0 2px 8px #ccc; border-radius:10px; overflow:hidden; margin-bottom:2rem; display:flex; flex-direction:column; height:100%; cursor:pointer;">
-					<img src="/assets/img/publications_and_presentations.jpg" alt="Publications and Presentations" style="width:100%; height:180px; object-fit:cover;">
+										<img src="/assets/img/figurines-card.jpg" alt="Six Chinese ivory figurines from the Eskenazi Museum of Art" style="width:100%; height:180px; object-fit:cover;">
 					<div style="padding:1rem; flex:1 1 auto; min-height:180px; display:flex; flex-direction:column;">
 						<h2 style="margin-top:0;">Publications & Presentations</h2>
 						<p style="flex:1 1 auto;">Our latest work, including “Ivory as Archive” in the <i>American Historical Review</i> (2026), and talks at the Field Museum and the Newberry Library.</p>
