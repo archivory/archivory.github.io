@@ -4,14 +4,14 @@ layout: page
 permalink: /partner
 ---
 
-<p style="text-align:center;font-size:1.3rem;font-weight:500;line-height:1.6;color:#483b32;max-width:760px;margin:0.5rem auto 2.5rem auto;text-wrap:balance;">Whether you have an heirloom at home, care for a museum collection, or run programs for your community, there are many ways to join us in recovering the history of ivory.</p>
+<p style="text-align:center;font-size:1.3rem;font-weight:500;line-height:1.6;color:#483b32;max-width:760px;margin:0.5rem auto 2.5rem auto;text-wrap:balance;">Whether you have an heirloom at home, care for a museum collection, or run programs for your community, we'd love to partner with you.</p>
 
 <div style="max-width:760px;margin:0 auto;">
 
 <h3>Share your ivory</h3>
-<p>Have an antique ivory object at home? Tell us its story. Indiana families have already donated more than 120 heirlooms to the project.</p>
+<p>Have an antique ivory object at home? We're eager to learn its story. Indiana families have already donated more than 120 heirlooms to the project.</p>
 
-<h3>Museums and collections</h3>
+<h3>Teach us about your collection</h3>
 <p>Curators, conservators, and collections managers know their objects best. We'd welcome the chance to learn about the ivory in your care (its history, provenance, and stories) and to explore minimally destructive scientific testing of selected pieces together.</p>
 
 <h3>Host a program</h3>
