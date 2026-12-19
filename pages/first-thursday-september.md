@@ -7,7 +7,7 @@ bannerphoto: first_thursdays.png
 
 <div class="cell large-10">
 <h3>First Thursday: September</h3>
-<p>Photos and media from the September First Thursday event.</p>
+<p>Photos from the September 2025 First Thursday Festival.</p>
 </div>
 
 <div class="grid-x grid-margin-x grid-margin-y">
