@@ -17,7 +17,7 @@ The ArchIvory team joined the Girl Scouts and their families at Circle the City.
 ### Talk and Discussion
 **December 1, 2025** · Meadowood Retirement Community, Bloomington, Indiana
 
-Jonathan Schlesinger gave an informal talk on ivory, its global role, and its history in Indiana.
+Jonathan Schlesinger gave a talk on the history and science of ivory.
 
 ### ArchIvory Story Time
 **November 11–12, 2025** · Tipton County Public Library
