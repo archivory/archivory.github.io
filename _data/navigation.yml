@@ -1,32 +1,18 @@
-
 # Site navigation links
 
 - title: Home
   url: /
-  excerpt:
-  image:
-- title: Partner with Us
-  url: /partner
-  excerpt:
-  image:
 - title: Research
   url: /research
-  excerpt:
-  image:
 - title: Events
   url: /events
-  excerpt:
-  image:
-  
 - title: Gallery
   url: /gallery
-  excerpt:
-  image:
-- title: Meet the Team
+- title: Team
   url: /team
-  excerpt:
-  image:
+- title: Acknowledgements
+  url: /acknowledgements
+- title: Get Involved
+  url: /partner
 - title: Contact
   url: /contact
-  excerpt:
-  image:
