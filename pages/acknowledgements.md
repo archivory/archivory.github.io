@@ -11,11 +11,11 @@ The ArchIvory project has been supported by:
 - Faculty Research Support Program—Seed Funding, IU Bloomington
 - Faculty Assistance in Data Science Program, IU Bloomington
 
-We are grateful for the support of the Eskenazi Museum of Art, the <a href="https://monroehistory.org/" target="_blank">Monroe County History Center</a>, Newfields, the Field Museum, the State Museum of Natural History in Stuttgart, and the many partners and citizens who have shared their expertise, oral histories, and heirlooms with us.
+We are grateful for the support of the Eskenazi Museum of Art, the <a href="https://monroehistory.org/" target="_blank">Monroe County History Center</a>, Newfields, the Field Museum, the State Museum of Natural History in Stuttgart, and the many partners and community members who have shared their expertise, oral histories, and heirlooms with us.
 
 Special thanks to the Porter County Museum for its kind donation of an <a href="{{ site.baseurl }}/assets/img/Ivory_Cane.jpg" target="_blank">ivory cane</a>, and to David Kloster of IU3D for his 3D imaging work, including models of the Eskenazi Museum's ivory figurines.
 
-We also thank our programming partners for their collaboration and support:
+We also thank our programming partners:
 
 - Vigo County Public Library
 - Tipton County Public Library
