@@ -4,16 +4,20 @@ format: page
 ---
 
 {% if page.bannerphoto and page.bannerphoto != "" %}
-<div class="darkbg" style="background-image: linear-gradient(rgba(72,59,50,0.72), rgba(72,59,50,0.72)), url('{{ site.baseurl }}{{ site.urlimg }}{{ page.bannerphoto }}'); background-size: cover; background-position: center; padding: 3.5rem 0 3.2rem 0; margin-bottom: 2.5rem;">
+<div class="darkbg" style="background-image: linear-gradient(rgba(72,59,50,0.72), rgba(72,59,50,0.72)), url('{{ site.baseurl }}{{ site.urlimg }}{{ page.bannerphoto }}'); background-size: cover; background-position: center; padding: 2.6rem 0 2.6rem 0; margin-bottom: 2.5rem;">
 {% else %}
-<div class="darkbg" style="padding-bottom:1.2rem;margin-bottom:2.5rem;">
+<div class="darkbg" style="padding: 0.4rem 0 1.4rem 0; margin-bottom: 2.5rem;">
 {% endif %}
 <div class="grid-container">
-<h1 class="center siteheader subheadline"{% if page.bannerphoto and page.bannerphoto != "" %} style="text-shadow:0 1px 6px rgba(0,0,0,0.6);"{% endif %}>{{ page.title }}</h1>
+<h1 class="center siteheader subheadline" style="font-size:2rem;margin:0;padding-bottom:0;{% if page.bannerphoto and page.bannerphoto != "" %}text-shadow:0 1px 6px rgba(0,0,0,0.6);{% endif %}">{{ page.title }}</h1>
 </div>
 </div>
 
-<div class="grid-container">
+<style>
+  .page-body h2 { font-size: 1.65rem; margin-top: 1.6rem; }
+  .page-body h3 { font-size: 1.35rem; margin-top: 1.4rem; margin-bottom: 0.3rem; }
+</style>
+<div class="grid-container page-body">
 	<div class="grid-x grid-padding-x">
 		<div class="large-12 cell">
 			<!--page start-->
