@@ -44,14 +44,14 @@ permalink: /research
     <img src="/assets/img/figurines-card.jpg" alt="Six Chinese ivory figurines from the Eskenazi Museum of Art">
     <div class="rs-body">
       <h3>Publications &amp; Presentations</h3>
-           <p>Articles, book chapters, and talks from the British Museum to Lusaka National Park.</p>
+           <p>Articles, book chapters, and talks.</p>
     </div>
   </a>
   <a class="rs-card" href="/contact">
       <img src="/assets/img/elephants-card-2.jpg" alt="Elephants at sunrise, Kafue National Park, Zambia">
     <div class="rs-body">
       <h3>Share Your Ivory</h3>
-      <p>Indiana families have donated more than 120 heirlooms to the project. Have your own antique ivory object and a story to tell?</p>
+      <p>Indiana families have donated more than 120 heirlooms to the project. Have an antique ivory object and a story to tell?</p>
     </div>
   </a>
 </div>
