@@ -28,7 +28,7 @@ bannerphoto:
 </figure>
 </div>
 
-<p style="font-size:0.95rem;color:#666;margin-bottom:2.5rem;"><em>European ivory fans in our database by country of attribution, 18th and 19th centuries. Each circle represents a country, not a specific city. Note that the two maps use different scales.</em></p>
+<p style="font-size:0.95rem;color:#666;margin-bottom:2.5rem;"><em>European ivory fans in our database by country of attribution. Circles mark countries, not cities. Note: the two maps use different scales.</em></p>
 
 <h2>Work with us</h2>
 
