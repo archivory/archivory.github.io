@@ -44,7 +44,7 @@ permalink: /research
     <img src="/assets/img/figurines-card.jpg" alt="Six Chinese ivory figurines from the Eskenazi Museum of Art">
     <div class="rs-body">
       <h3>Publications &amp; Presentations</h3>
-           <p>Articles, book chapters, and talks.</p>
+           <p>Articles, book chapters, talks.</p>
     </div>
   </a>
   <a class="rs-card" href="/contact">
