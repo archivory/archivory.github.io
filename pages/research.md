@@ -41,7 +41,7 @@ permalink: /research
     <img src="/assets/img/figurines-card.jpg" alt="Six Chinese ivory figurines from the Eskenazi Museum of Art">
     <div class="rs-body">
       <h3>Publications &amp; Presentations</h3>
-      <p>Our latest work, including “Ivory as Archive” in the <i>American Historical Review</i> (2026), and talks at the Field Museum and the Newberry Library.</p>
+      <p>Articles, book chapters, and talks, from Bloomington to Lusaka.</p>
     </div>
   </a>
   <a class="rs-card" href="/contact">
