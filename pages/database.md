@@ -5,7 +5,7 @@ permalink: /database
 bannerphoto:
 ---
 
-<p>Our goal is an open-access database that brings curatorial records and scientific analyses of ivory objects together on one platform. We have already identified more than 85,000 ivory objects in museum collections, and we are adding test results for selected pieces as our analyses progress. Each record brings together an object's date, attribution, material, and, where available, images and scientific test results.</p>
+<p>Our goal is an open-access database that brings curatorial records and scientific analyses of ivory objects together on one platform. We have already identified more than 85,000 ivory objects in museum collections, and we are adding test results for selected pieces as our analyses progress. Each record brings together an object's date, attribution, material, dimensions, and, where available, images and scientific test results.</p>
 
 <p>When it launches, the database will help researchers and the public:</p>
 
@@ -15,7 +15,7 @@ bannerphoto:
 
 <h2>A first look at the data</h2>
 
-<p>Ivory fans are our first case study, chosen because they are so well catalogued. These maps show the ivory fans in our database, grouped by the country where they are attributed to have been made. They reflect what major museums chose to collect and how they catalogued it, not necessarily how many fans were actually produced. That gap between surviving collections and past production is itself one of the questions the database is designed to explore.</p>
+<p>Ivory fans are our first case study, chosen because they are so well catalogued. These maps show the ivory fans in our database, grouped by the country where they are attributed to have been made. They reflect what major museums chose to collect and how they catalogued it, not necessarily how many fans were actually produced. That gap between surviving collections and past production is itself one of the questions the database aims to explore.</p>
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.5rem;margin:1.5rem 0 0.8rem 0;">
 <figure style="margin:0;">
