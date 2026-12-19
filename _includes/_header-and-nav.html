@@ -19,33 +19,15 @@ Top Bar
       <ul class="vertical medium-horizontal dropdown menu menu-hover-lines" data-responsive-menu="accordion medium-dropdown">
 <!--
 ==================================================
-Home Link for Mobile
-================================================== -->
-			<li class="darkbg home-nav-small">
-			  <a href="{{ site.baseurl }}/">
-				Home
-			  </a>
-			</li>
-<!--
-==================================================
 Nav Loop
 ================================================== -->
 {% for nav in site.data.navigation %}
-  {% if nav.title != "Partner with Us" %}
     <li class="darkbg{% if page.url == nav.url %} active{% endif %}">
       {% if nav.url contains "http" %}<a href="{{ nav.url }}" target="_blank">{% else %}<a href="{{ site.baseurl }}{{ nav.url }}">{% endif %}
-        {{ nav.title }}<!--{{ page.url }} == {{ nav.url }}-->
+        {{ nav.title }}
       </a>
     </li>
-  {% endif %}
 {% endfor %}
-      <li>
-        <a href="#">More</a>
-        <ul class="vertical menu">
-          <li><a href="{{ site.baseurl }}/partner">Partner with Us</a></li>
-          <li><a href="{{ site.baseurl }}/acknowledgements">Acknowledgements</a></li>
-        </ul>
-      </li>
       </ul>
     </div>
 
