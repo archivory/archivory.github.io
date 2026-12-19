@@ -18,7 +18,7 @@ permalink: /partner
 <p>We bring talks, story times, and hands-on activities to libraries, schools, senior communities, and youth groups. See our <a href="/events">past programs</a>.</p>
 
 <h3>Collaborate</h3>
-<p>We welcome partners in research, conservation, and exhibitions, from historians and scientists to museums and wildlife organizations.</p>
+<p>We welcome historians, scientists, museums, wildlife organizations, and community groups as partners.</p>
 
 <p style="text-align:center;margin:2.5rem 0 1rem 0;"><a href="/contact" style="display:inline-block;background:#483b32;color:#faf8f0;font-weight:600;font-size:1.1rem;padding:0.8rem 1.8rem;border-radius:6px;text-decoration:none;">Get in touch</a></p>
 
