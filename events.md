@@ -32,7 +32,7 @@ Families explored elephants and conservation through a library scavenger hunt.
 ### Family Learning Day
 **September 27, 2025** · Vigo County Public Library, Terre Haute, Indiana
 
-We met families in Terre Haute, talked about ivory, and carved… Ivory soap. Our soap carving activity, designed by Ellie Kurt, is fun for all ages and offers a hands-on way to understand the relationship between materials and art.
+We met families in Terre Haute, talked about ivory, and carved Ivory soap. The soap carving activity, designed by Ellie Kurt, is fun for all ages and offers a hands-on way to understand the relationship between materials and art.
 
 ### First Thursday Festival
 **September 5, 2025** · Fine Arts Plaza, Indiana University, Bloomington
@@ -43,7 +43,5 @@ The ArchIvory team shared the project and our soap carving activity with festiva
 **April 3, 2025** · Fine Arts Plaza, Indiana University, Bloomington
 
 Our first public event, bringing the community together to learn about elephants and ivory, with soap carving for all ages.
-
-Our first public event, bringing the community together to learn about elephants and ivory.
 
 <p style="margin-top:2.5rem;font-style:italic;">Looking for our scholarly talks? See <a href="/publications-and-presentations/" style="white-space:nowrap;">Publications &amp; Presentations</a>.</p>
