@@ -10,8 +10,8 @@ bannerphoto:
 <p>When it launches, the database will help researchers and the public:</p>
 
 - **Track change over time** across regions, eras, and object types
-- **Visualize patterns** that no single collection can reveal
-- **Find related objects** in different collections
+- **Visualize patterns** across collections
+- **Find related objects** across collections
 
 <h2>A first look at the data</h2>
 
