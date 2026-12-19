@@ -1,5 +1,5 @@
 ---
-title: Partner with Us
+title: Get Involved
 layout: page
 permalink: /partner
 ---
