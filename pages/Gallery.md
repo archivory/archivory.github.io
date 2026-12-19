@@ -39,20 +39,11 @@ Six Chinese ivory figurines from the Eskenazi Museum of Art, scanned in 3D by IU
 			   </div>
 		   </a>
 	   </div>
-	   <div class="cell small-12 medium-6">
+	   <div class="cell small-12 medium-6 medium-offset-3">
 		   <a href="/pages/first-thursday-september" style="text-decoration:none;">
 			   <div style="background:#f5f5f5; border-radius:10px; padding:2em; text-align:center; box-shadow:0 2px 8px #ccc; height:180px; display:flex; flex-direction:column; justify-content:center;">
 				   <h4>First Thursday: September</h4>
 				   <p style="color:#333;">View photos and media from the September First Thursday event.</p>
-			   </div>
-		   </a>
-	   </div>
-	   <!-- New Collection: Family Learning Day at Vigo County Public Library -->
-	   <div class="cell small-12 medium-6">
-		   <a href="/pages/family-learning-day-vigo-county" style="text-decoration:none;">
-			   <div style="background:#f5f5f5; border-radius:10px; padding:2em; text-align:center; box-shadow:0 2px 8px #ccc; height:180px; display:flex; flex-direction:column; justify-content:center;">
-				   <h4>Family Learning Day at Vigo County Public Library</h4>
-				   <p style="color:#333;">View photos and media from Family Learning Day at VCPL.</p>
 			   </div>
 		   </a>
 	   </div>
