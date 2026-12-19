@@ -5,7 +5,7 @@ permalink: /events
 bannerphoto:
 ---
 
-<p style="text-align:center;font-size:1.15rem;line-height:1.65;max-width:820px;margin:0.5rem auto 2.5rem auto;">Across Indiana, we partner with libraries, museums, senior communities, and youth groups to bring the history of ivory to life. For our scholarly talks, see <a href="/publications-and-presentations/">Publications &amp; Presentations</a>.</p>
+<p style="text-align:center;font-size:1.3rem;font-weight:500;line-height:1.6;color:#483b32;max-width:820px;margin:0.5rem auto 2.5rem auto;">Across Indiana, we partner with libraries, museums, senior communities, and youth groups to bring the history of ivory to life. For our scholarly talks, see <a href="/publications-and-presentations/">Publications &amp; Presentations</a>.</p>
 
 <!-- To add an event: copy one block below (from ### to the blank line after it), paste it at the top of the list, and edit. Newest events go first. -->
 
