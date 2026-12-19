@@ -3,14 +3,8 @@ layout: default
 format: page
 ---
 
-{% if page.bannerphoto and page.bannerphoto != "" %}
-<div class="darkbg" style="background-image: linear-gradient(rgba(72,59,50,0.72), rgba(72,59,50,0.72)), url('{{ site.baseurl }}{{ site.urlimg }}{{ page.bannerphoto }}'); background-size: cover; background-position: center; padding: 2.6rem 0 2.6rem 0; margin-bottom: 2.5rem;">
-{% else %}
-<div class="darkbg" style="padding: 0.4rem 0 1.4rem 0; margin-bottom: 2.5rem;">
-{% endif %}
-<div class="grid-container">
-<h1 class="center siteheader subheadline" style="font-size:2rem;margin:0;padding-bottom:0;{% if page.bannerphoto and page.bannerphoto != "" %}text-shadow:0 1px 6px rgba(0,0,0,0.6);{% endif %}">{{ page.title }}</h1>
-</div>
+<div class="grid-container" style="margin-top:2.6rem;margin-bottom:1.6rem;text-align:center;">
+<h1 style="font-family:'Raleway',sans-serif;font-weight:600;font-size:2rem;color:#483b32;letter-spacing:0.06em;margin:0;display:inline-block;border-bottom:3px solid #abbf73;padding-bottom:0.35rem;">{{ page.title }}</h1>
 </div>
 
 <style>
