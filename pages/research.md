@@ -45,7 +45,7 @@ permalink: /research
     </div>
   </a>
   <a class="rs-card" href="/contact">
-    <img src="/assets/img/elephants-card-2.jpg" alt="Elephants in Zambia at sunset">
+      <img src="/assets/img/elephants-card-2.jpg" alt="Elephants at sunrise, Kafue National Park, Zambia">
     <div class="rs-body">
       <h3>Share Your Ivory</h3>
       <p>Indiana families have donated more than 120 heirlooms to the project. Have an ivory object at home? We'd love to learn its story.</p>
