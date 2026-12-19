@@ -43,8 +43,7 @@ permalink: /research
 		<div class="cell small-12 medium-4">
 					<a href="/contact" style="text-decoration:none; color:inherit;">
 						<div class="card" style="box-shadow:0 2px 8px #ccc; border-radius:10px; overflow:hidden; margin-bottom:2rem; display:flex; flex-direction:column; height:100%; cursor:pointer;">
-							<img src="/assets/img/elephants.jpg" alt="Elephants" style="width:100%; height:180px; object-fit:cover; border-bottom:2px solid #eee;">
-							<div style="padding:1rem; flex:1 1 auto; min-height:180px; display:flex; flex-direction:column;">
+<img src="/assets/img/elephants-card-2.jpg" alt="Elephants in Zambia at sunset" style="width:100%; height:180px; object-fit:cover; border-bottom:2px solid #eee;">							<div style="padding:1rem; flex:1 1 auto; min-height:180px; display:flex; flex-direction:column;">
 								<h2 style="margin-top:0;">Share Your Ivory</h2>
 								<p style="flex:1 1 auto;">Indiana families have donated more than 120 heirlooms to the project. Have an ivory object at home? We'd love to learn its story.</p>
 							</div>
