@@ -12,12 +12,12 @@ bannerphoto:
 ### Circle the City 2026
 **April 25, 2026** · Camp Dellwood, Indianapolis, Indiana
 
-The ArchIvory team joined the Girl Scouts at Circle the City 2026, sharing the history of ivory and elephants with scouts and their families.
+The ArchIvory team joined the Girl Scouts and their families at Circle the City.
 
 ### Talk and Discussion
 **December 1, 2025** · Meadowood Retirement Community, Bloomington, Indiana
 
-Our first public education session: Jonathan Schlesinger gave an informal talk on ivory, its global role, and its history in Indiana.
+Jonathan Schlesinger gave an informal talk on ivory, its global role, and its history in Indiana.
 
 ### ArchIvory Story Time
 **November 11–12, 2025** · Tipton County Public Library
@@ -32,15 +32,17 @@ Families explored elephants and conservation through a library scavenger hunt.
 ### Family Learning Day
 **September 27, 2025** · Vigo County Public Library, Terre Haute, Indiana
 
-We met families on the banks of the Wabash, traded stories about ivory, and carved... soap. Our soap carving activity is fun for all ages and offers a hands-on way into the history of the ivory trade.
+We met families in Terre Haute, talked about ivory, and carved… Ivory soap. Our soap carving activity, designed by Ellie Kurt, is fun for all ages and offers a hands-on way to understand the relationship between materials and art.
 
 ### First Thursday Festival
-**September 5, 2025** · Fine Arts Plaza, Indiana University
+**September 5, 2025** · Fine Arts Plaza, Indiana University, Bloomington
 
-The ArchIvory team shared the project with festival visitors at our booth on the Fine Arts Plaza.
+The ArchIvory team shared the project and our soap carving activity with festival visitors on the Fine Arts Plaza.
 
 ### First Thursday Festival
-**April 3, 2025** · Fine Arts Plaza, Indiana University
+**April 3, 2025** · Fine Arts Plaza, Indiana University, Bloomington
+
+Our first public event, bringing the community together to learn about elephants and ivory, with soap carving for all ages.
 
 Our first public event, bringing the community together to learn about elephants and ivory.
 
