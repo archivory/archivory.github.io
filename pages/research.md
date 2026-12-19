@@ -6,9 +6,12 @@ permalink: /research
 
 <style>
   .rs-feature { background:#fff; border-radius:10px; box-shadow:0 2px 8px #ccc; border-top:4px solid #abbf73; padding:1.6rem 2rem; margin:0 auto 2.5rem auto; }
-  .rs-feature .rs-label { margin:0 0 0.4rem 0; font-size:0.85rem; text-transform:uppercase; letter-spacing:0.08em; color:#836249; }
+  .rs-feature .rs-label { margin:0 0 0.7rem 0; font-size:0.85rem; text-transform:uppercase; letter-spacing:0.08em; color:#836249; }
   .rs-feature h2 { margin:0 0 0.6rem 0; }
   .rs-feature p { color:#483b32; }
+  .rs-feature h2, .rs-feature .rs-q, .rs-feature .rs-cite { margin:0 0 0.7rem 0; line-height:1.4; }
+  .rs-feature .rs-cite { font-size:0.95rem; color:#666; }
+  .rs-feature .rs-go { margin:1.1rem 0 0 0; }
   .rs-link { font-weight:600; color:#483b32; text-decoration:none; border-bottom:3px solid #abbf73; padding-bottom:2px; }
   .rs-link:hover { border-bottom-color:#483b32; color:#483b32; }
   .rs-cards { display:grid; grid-template-columns:repeat(3, 1fr); gap:1.8rem; margin-bottom:2.5rem; }
@@ -24,9 +27,9 @@ permalink: /research
 <div class="rs-feature">
   <p class="rs-label">Featured publication</p>
   <h2>“Ivory as Archive: Environmental History in Museum Collections”</h2>
-  <p style="margin-bottom:0.3rem;">What can six ivory figurines at IU's Eskenazi Museum of Art teach us?</p>
-  <p style="font-size:0.95rem;color:#666;margin-bottom:0.9rem;"><i>American Historical Review</i> 131, no. 3 (2026), History Lab.</p>
-  <p style="margin-bottom:0;"><a class="rs-link" href="https://doi.org/10.1093/ahr/rhag323">Read the article &rarr;</a></p>
+  <p class="rs-q">What can six ivory figurines at IU's Eskenazi Museum of Art teach us?</p>
+  <p class="rs-cite"><i>American Historical Review</i> 131, no. 3 (2026), History Lab.</p>
+  <p class="rs-go"><a class="rs-link" href="https://doi.org/10.1093/ahr/rhag323">Read the article &rarr;</a></p>
 </div>
 
 <div class="rs-cards">
