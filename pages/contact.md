@@ -2,10 +2,10 @@
 title: Contact
 layout: page
 permalink: /contact
-bannerphoto: contact.jpg
+bannerphoto: elephants-banner.jpg
 ---
 
-<p style="text-align:center;font-size:1.3rem;font-weight:500;line-height:1.6;color:#483b32;max-width:760px;margin:0.5rem auto 2rem auto;text-wrap:balance;">Have an antique ivory object, a collection to share, or an idea for working together? We'd love to hear from you.</p>
+<p style="text-align:center;font-size:1.3rem;font-weight:500;line-height:1.6;color:#483b32;max-width:760px;margin:2.5rem auto 2rem auto;text-wrap:balance;">Have an antique ivory object, a collection to share, or an idea for working together? We'd love to hear from you.</p>
 
 <p style="text-align:center;margin:2rem 0;"><a href="mailto:joschles@iu.edu" style="display:inline-block;background:#483b32;color:#faf8f0;font-weight:600;font-size:1.1rem;padding:0.8rem 1.8rem;border-radius:6px;text-decoration:none;">Email us: joschles@iu.edu</a></p>
 
