@@ -37,7 +37,7 @@ permalink: /research
     <img src="/assets/img/fan-map-18th-century.jpg" alt="Map of ivory fans in museum collections, 18th century">
     <div class="rs-body">
       <h3>Database</h3>
-      <p>A database of more than 85,000 museum objects catalogued as ivory.<br>Public&nbsp;tools&nbsp;coming&nbsp;soon.</p>
+      <p>A database of more than 85,000 museum objects catalogued as ivory.<br>Public&nbsp;tools&nbsp;in&nbsp;development.</p>
     </div>
   </a>
   <a class="rs-card" href="/publications-and-presentations">
