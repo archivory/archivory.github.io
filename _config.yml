@@ -43,12 +43,14 @@ repository: 'archivory/archivory.github.io' # change this to your repository nam
 
 # Title of your website
 title: "ArchIvory"
+name: "ArchIvory"
 
 # Subtitle of your website. Leave blank if you want to.
 subtitle: "Ivory as an archive of environmental history"
 
 # A longer description of your site (max 150 words). Helps search engines find you.
 description: "ArchIvory studies ivory carvings, from museum masterpieces to family heirlooms, as archives of environmental history."
+keywords: "ivory, environmental history, elephants, museum collections, ZooMS, heirlooms, Indiana"
 
 # These credits show up in the includes/_footer.html
 # Main author of the website.
@@ -141,7 +143,7 @@ collections:
 
 
 # This URL is the main address for absolute links. This will usually be blank.
-url: 
+url: "https://www.archivory.org"
 # If this archive will be in a folder (kalanicraig.com/community-archive/) instead of in its own main site (idahatiu.github.io) add that folder name here. This will usually be blank.
 baseurl: ""
 
