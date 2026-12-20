@@ -1,7 +1,7 @@
 ---
 title: The Team
 layout: page
-permalink: /team
+permalink: /team/
 bannerphoto: team_ivory_beads_large.png
 ---
 <div class="grid-x grid-padding-y align-center">
