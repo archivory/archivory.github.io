@@ -7,7 +7,7 @@ bannerphoto:
 
 <p>Our goal is a relational database that brings curatorial records and scientific analyses of ivory objects together on one platform. The database already holds records for more than 85,000 objects catalogued as ivory, drawn from museums' published collection catalogues and from our work with county historical societies and museums across Indiana. We are adding test results for selected pieces as our analyses progress. Each record includes an object's date, attribution, material, and dimensions, along with images and test results where available. We aim to make as much of the database public as possible without compromising privacy, confidentiality, or intellectual property, or aiding the illegal ivory trade.</p>
 
-<p>When it launches, the database will help researchers and the public:</p>
+<p>The database will help researchers and the public:</p>
 
 - **Track change over time** across regions, eras, and object types
 - **Visualize patterns** that no single collection can reveal
